@@ -1,0 +1,11 @@
+{
+  "name": "osaka-charter-bus",
+  "version": "1.0.2",
+  "description": "Explore private charter buses, vehicle capacities, reference prices and the official quote form in Osaka and Kansai, Japan. Read-only.",
+  "author": {
+    "name": "MIA Co., Ltd.",
+    "url": "https://osakacharterbus.com"
+  },
+  "homepage": "https://osakacharterbus.com/en/",
+  "privacyPolicyUrl": "https://osakacharterbus.com/en/privacy/"
+}
