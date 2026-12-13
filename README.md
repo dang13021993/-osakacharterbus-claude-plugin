@@ -13,4 +13,4 @@ Private charter buses, minibuses and coaches with driver in Osaka and Kansai, op
 
 All tools are read-only. The server never submits a quote request, looks up an existing quote, takes payment or reserves a vehicle.
 
-Website: https://osakacharterbus.com/en/ · Privacy policy: https://osakacharterbus.com/en/privacy/ · Contact: helo@osakacharterbus.com · License: MIT.
+Website: https://osakacharterbus.com/en/ · Privacy policy: https://osakacharterbus.com/en/privacy/ · Contact: helo@osakacharterbus.com. License: see LICENSE.
